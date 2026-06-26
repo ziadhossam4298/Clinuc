@@ -1,0 +1,101 @@
+/* start style header Home */
+.header-home {
+    background-image: url(../img/download.jpg);
+    background-size: cover;
+    height: 700px;
+}
+
+.header-home h3 {
+    
+    background-color: #57a089;
+    
+    
+    margin: auto;
+    width: 300px;
+    padding: 37px;
+    line-height: 1.7;
+    font-family: monospace;
+    border-radius: 27px;
+    /* text-align: center; */
+    margin-top: 200px;
+}
+
+/* end style header Home */
+
+/* start style main school section */
+
+.main-school h2{
+     color:#074d4c ;
+
+}
+.main-school h3{
+    color: #4d9da5;
+}
+ 
+
+/* end style main school section */
+
+/* start style cards */
+.cards{
+    height: 700px;
+    background: url(../img/Path\ 62.png) , url(../img/i-love-my-job-so-much_329181-2178.png);
+    background-size: cover;
+}
+.cards h2{
+    margin-bottom: 80px !important;
+    margin-top: 67px !important;
+}
+.cards h5{
+    font-size: 15px !important;
+    color: #4d9da5;
+}
+
+@media only screen and (max-width:992px) {
+    .cards{
+        height: fit-content;
+        padding-bottom: 30px;
+    }
+}
+@media only screen and (max-width:576px) {
+    .cards h2{
+    
+         margin-top: 140px !important;
+        
+    }
+}
+
+/* end style cards */
+
+/* start style name dr */
+
+@media only screen and (max-width:768px){
+    .name-dr{
+       width: 60%;
+       display: block;
+       margin: auto;
+    }
+
+}
+
+/* end style name dr */
+
+/* start style footer  */
+
+.footer-end{
+    background-color: #0f7b65;
+    border-radius: 150px 150px 0px 0px;
+    margin-top: 40px;
+    padding: 80px 0px;
+    line-height: 1.8;
+}
+.footer-end h5{
+    color: #e78b79;
+}
+.footer-end a{
+    display: block;
+    color: #fff;
+    line-height: 2.3;
+}
+
+/* end style footer  */
+
